@@ -2,6 +2,10 @@
 
 Till is a full-stack MERN application for recording and reviewing personal spending. Users can add, edit, and delete expense lines, filter them by merchant or category, navigate months, and view category totals.
 
+## Practical Problem
+
+Personal expense records are often scattered across notes or spreadsheets. Till provides one focused log for recording spending, grouping monthly costs by category, and filtering or sorting entries quickly.
+
 ## Features
 
 - Create, update, and delete expenses
@@ -108,7 +112,7 @@ The built frontend is written to `client/dist`. Configure hosting so `/api` rout
 ## Deployed Application
 
 - Frontend: https://freggatill.netlify.app/
-- Backend: http://fregga.onrender.com/
+- Backend: https://fregga.onrender.com/
 
 ## Testing
 
