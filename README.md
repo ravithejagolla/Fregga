@@ -147,25 +147,21 @@ Validation rejects invalid categories, amounts with more than two decimal places
 
 ## Screenshots and Demo
 
-Add screenshots or a short recording here before submission. A useful demo should show:
+### Monthly Expense Ledger
 
-1. Loading the monthly ledger.
-2. Adding a categorized expense.
-3. Filtering/searching and changing the month.
-4. Editing and deleting an expense.
-5. Viewing API validation errors.
+![Till monthly expense ledger](docs/screenshots/till-expense-ledger.png)
 
-## AI Development Experience
+The screen shows the monthly total, category breakdown, merchant search, sorting, and expense ledger.
 
-The Code0 VS Code extension (https://marketplace.visualstudio.com/items?itemName=frigga.code0) was used as a development aid. Code0 suggestions were treated as drafts rather than accepted without verification.
+## Code0 VS Code Extension Experience
 
-Three development tasks where Code0 was used:
+Code0 (https://marketplace.visualstudio.com/items?itemName=frigga.code0) was used to assist development and debugging. Code0 suggestions were reviewed and validated before implementation.
 
-1. **Application understanding:** Code0 helped map the React/Vite frontend, Express route handlers, Mongoose model, and environment configuration before changes were made. I independently verified the request flow through `client/src/api.js`, `server/src/app.js`, and `server/src/routes/expenses.js`.
-2. **Component implementation:** Code0-assisted drafting helped organize the expense form and ledger UI. I validated controlled form state, date boundaries, field errors, edit/delete behavior, and the result against the running application.
-3. **API and database integration:** Code0 helped draft route and validation structure. I reviewed the Mongoose operations and independently ran the Supertest suite against MongoDB Memory Server.
-4. **Debugging:** Code0 was used to investigate API response and environment configuration issues. I verified fixes with health requests, integration tests, frontend lint, and a production frontend build.
-5. **Documentation and testing:** Code0 assisted with README organization and test-case coverage suggestions. I added the final setup instructions and ran the documented commands myself.
+1. **Bug Hunter:** Used the Bug Hunter workflow to inspect application behavior and identify defects in API responses and frontend state handling. Suspected issues were reproduced locally, traced through the request flow, and corrected only after verification.
+2. **Security Review:** Used Code0 security-review support to examine CORS configuration, environment variables, request validation, MongoDB identifiers, and error responses. The review resulted in explicit production-origin handling and no exposed credentials in the README or source.
+3. **Git Graph:** Used Git Graph to track branch history and commits, review changes before submission, and confirm that deployment and documentation updates remained separated and understandable.
+4. **Application understanding:** Code0 helped map the React/Vite frontend, Express route handlers, Mongoose model, and environment configuration. The request flow was independently verified through `client/src/api.js`, `server/src/app.js`, and `server/src/routes/expenses.js`.
+5. **API, debugging, and testing:** Code0 assisted with route structure, environment configuration, test coverage ideas, and debugging. Final fixes were validated using the Supertest suite, frontend lint, a production build, and live health/API checks.
 
 ## Known Limitations
 
