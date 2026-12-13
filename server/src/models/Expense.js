@@ -14,7 +14,7 @@ const expenseSchema = new mongoose.Schema(
     amount: {
       type: Number,
       required: [true, "Amount is required."],
-      min: [0.01, "Amount must be at least 0.01."],
+      min: [1, "Amount must be at least 1."],
       max: [1_000_000, "Amount must be 1000000 or less."],
     },
     category: {

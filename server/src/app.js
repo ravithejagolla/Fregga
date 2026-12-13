@@ -5,9 +5,23 @@ import { errorHandler, notFound } from "./middleware/errorHandler.js";
 
 export function createApp() {
   const app = express();
-  const origin = process.env.CLIENT_ORIGIN || "http://localhost:5173";
+  const allowedOrigins = new Set([
+    "http://localhost:5173",
+    "https://freggatill.netlify.app",
+    ...(process.env.CLIENT_ORIGIN || "").split(",").map((origin) => origin.trim()).filter(Boolean),
+  ]);
 
-  app.use(cors({ origin }));
+  app.use(
+    cors({
+      origin(origin, callback) {
+        if (!origin || allowedOrigins.has(origin)) {
+          callback(null, true);
+          return;
+        }
+        callback(null, false);
+      },
+    }),
+  );
   app.use(express.json());
 
   app.get("/api/health", (req, res) => {

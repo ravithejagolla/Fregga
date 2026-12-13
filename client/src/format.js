@@ -10,9 +10,9 @@ export const CATEGORIES = [
 ];
 
 export function money(amount) {
-  return new Intl.NumberFormat("en-US", {
+  return new Intl.NumberFormat("en-IN", {
     style: "currency",
-    currency: "USD",
+    currency: "INR",
   }).format(amount);
 }
 
@@ -69,11 +69,11 @@ export function sampleLines(year, monthIndex) {
   };
 
   return [
-    { merchant: "Corner bakery", amount: 6.4, category: "Food", spentOn: pick(2), note: "Morning bun and coffee" },
-    { merchant: "Metro card", amount: 33, category: "Transport", spentOn: pick(1), note: "Month pass" },
-    { merchant: "Green grocer", amount: 28.15, category: "Food", spentOn: pick(4), note: "Fruit and oats" },
-    { merchant: "City power", amount: 64.2, category: "Utilities", spentOn: pick(5), note: "Electric bill" },
-    { merchant: "Night market", amount: 18.5, category: "Entertainment", spentOn: pick(7), note: "Two tickets" },
-    { merchant: "Pharmacy", amount: 12.75, category: "Health", spentOn: pick(9), note: "Cold medicine" },
+    { merchant: "Corner bakery", amount: 640, category: "Food", spentOn: pick(2), note: "Morning bun and coffee" },
+    { merchant: "Metro card", amount: 330, category: "Transport", spentOn: pick(1), note: "Month pass" },
+    { merchant: "Green grocer", amount: 281.15, category: "Food", spentOn: pick(4), note: "Fruit and oats" },
+    { merchant: "City power", amount: 642, category: "Utilities", spentOn: pick(5), note: "Electric bill" },
+    { merchant: "Night market", amount: 185, category: "Entertainment", spentOn: pick(7), note: "Two tickets" },
+    { merchant: "Pharmacy", amount: 127.75, category: "Health", spentOn: pick(9), note: "Cold medicine" },
   ];
 }

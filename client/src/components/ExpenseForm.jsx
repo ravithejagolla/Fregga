@@ -142,7 +142,7 @@ export default function ExpenseForm({ expense, defaultDate, onClose, onSaved, on
               inputMode="decimal"
               value={form.amount}
               onChange={(event) => setField("amount", event.target.value)}
-              placeholder="0.00"
+              placeholder="₹0.00"
               aria-invalid={Boolean(fieldErrors.amount)}
             />
             {fieldErrors.amount ? <span className="field-error">{fieldErrors.amount}</span> : null}
