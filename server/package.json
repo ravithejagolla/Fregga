@@ -1,0 +1,23 @@
+{
+  "name": "till-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Express API for the Till spending log",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "test": "node --test --test-timeout 180000 tests/expenses.test.js",
+    "seed": "node src/seed.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "mongoose": "^8.24.8"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^10.4.3",
+    "supertest": "^7.1.4"
+  }
+}
