@@ -105,6 +105,11 @@ npm --prefix client run build
 
 The built frontend is written to `client/dist`. Configure hosting so `/api` routes to the Express API, or set `VITE_API_URL` before building.
 
+## Deployed Application
+
+- Frontend: https://freggatill.netlify.app/
+- Backend: http://fregga.onrender.com/
+
 ## Testing
 
 Run the API integration suite:
